@@ -51,3 +51,8 @@ Além do raycast, utilizaremos os métodos de iluminação, como Directional e S
 
 Criaremos uma HUD para mostrar ao jogador os pontos coletados e quantos alimentos faltam para que ele passe de fase.
 
+
+### **Esboço:**
+
+![image](https://github.com/victortupinamba/Gourmet-em-A-o-/assets/101647391/b682e48e-3c50-45c1-b496-ee72c43284eb)
+
