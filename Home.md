@@ -40,6 +40,7 @@ Para o desenvolvimento do nosso jogo, utilizamos de inspirações alguns jogos q
 
 ![](https://cdn.discordapp.com/attachments/1132147464217055252/1136816618681405531/jADccgW4zFI-u2B80WmdFB_6KLS7DDrm41U3nO32AJzOWZJNIFfAPsBJsaEXh9HKDj5R7MVP6R5kCRX3WsLdcEZfw640-h400-e365-rj-sc0x00ffffff.png)
 
+"Papa's" é uma série de jogos de simulação e gerenciamento desenvolvida pela Flipline Studios. Cada jogo da série apresenta um estabelecimento diferente, como uma sorveteria, uma pizzaria, uma hamburgueria, entre outros. O objetivo principal é ajudar o personagem "Papa" (pai) e sua equipe a administrar o negócio, atender aos clientes, preparar os pedidos e ganhar dinheiro.
 
 ## **Elementos**
 
