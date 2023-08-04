@@ -54,5 +54,6 @@ Criaremos uma HUD para mostrar ao jogador os pontos coletados e quantos alimento
 
 ### **Esboço:**
 
-![image](https://github.com/victortupinamba/Gourmet-em-A-o-/assets/101647391/b682e48e-3c50-45c1-b496-ee72c43284eb)
+
+![image](https://github.com/victortupinamba/Gourmet-em-A-o-/assets/101647391/6fb715dc-72ab-4cde-ae32-23a8f5957be8)
 
